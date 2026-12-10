@@ -1,6 +1,6 @@
 cask "whatsapp-mcp" do
-  version "0.1.0"
-  sha256 "83fadb6b8cc51bd37c2cd19aa2726258869e07797f5feb6685e0a5a5754d5777"
+  version "0.1.2"
+  sha256 "089b94c93decb92fca453fc79483622542993f4ed376dc276841c43daba286da"
 
   url "https://github.com/mp-consulting/whatsapp-mcp/releases/download/v#{version}/WhatsAppMCP-#{version}.dmg"
   name "WhatsApp MCP"
