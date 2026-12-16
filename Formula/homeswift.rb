@@ -1,8 +1,8 @@
 class Homeswift < Formula
   desc "HomeKit bridge in Swift that runs Homebridge-style plugins"
   homepage "https://github.com/mp-consulting/homeswift"
-  url "https://github.com/mp-consulting/homeswift/archive/refs/tags/v0.39.5.tar.gz"
-  sha256 "4d6cd1e74a015503319304d90b4d421157ee9a5769820ae1bc401b27869bac52"
+  url "https://github.com/mp-consulting/homeswift/archive/refs/tags/v0.40.0.tar.gz"
+  sha256 "609637b42be2b2d3864b22d7f907587a4f4c0ae64972489edb2cb3efda5b2a6e"
   license "MIT"
   head "https://github.com/mp-consulting/homeswift.git", branch: "main"
 
