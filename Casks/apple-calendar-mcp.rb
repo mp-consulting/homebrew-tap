@@ -1,6 +1,6 @@
 cask "apple-calendar-mcp" do
-  version "0.4.1"
-  sha256 "3e8ae3a03c6f394aa5d6b3347293c1da0b1d9f90f6d8b82c829cedbb8d807b0a"
+  version "0.5.0"
+  sha256 "93a67a605b932340fd40c36aa2b0dc1edeed7b24fa7ae1ec4ff263fa42f5086d"
 
   url "https://github.com/mp-consulting/apple-calendar-mcp/releases/download/v#{version}/AppleCalendarMCP-#{version}.dmg"
   name "Apple Calendar MCP"
