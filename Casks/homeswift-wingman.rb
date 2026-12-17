@@ -1,6 +1,6 @@
 cask "homeswift-wingman" do
-  version "0.4.1"
-  sha256 "5cc674a3fac27f13b446c6148d2d1193a98d11677bdd572fa64cf6f2dad55394"
+  version "0.5.0"
+  sha256 "b2add42967871a584da406621e421c00208c546c9eddb0b663bc1ef2ccdb9b32"
 
   url "https://github.com/mp-consulting/homeswift-wingman/releases/download/v#{version}/HomeswiftWingman-#{version}.dmg"
   name "Homeswift Wingman"
