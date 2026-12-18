@@ -1,6 +1,6 @@
 cask "apple-mail-mcp" do
-  version "0.8.0"
-  sha256 "b0689a38fd18c251d17581bc6ad034f8d936353c09138f488968149004ddadfa"
+  version "0.8.1"
+  sha256 "e334364bb70ea4eb850640941cea8ebed8ee2a02192569ad49f98bc154b96b64"
 
   url "https://github.com/mp-consulting/apple-mail-mcp/releases/download/v#{version}/AppleMailMCP-#{version}.dmg"
   name "Apple Mail MCP"
